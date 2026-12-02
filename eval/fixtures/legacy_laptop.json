@@ -1,0 +1,64 @@
+{
+  "timestamp_utc": "2026-12-02T15:00:00Z",
+  "computer_name": "LEGACY-LAPTOP-01",
+  "manufacturer": "Dell Inc.",
+  "model": "Inspiron 15 3567",
+  "is_admin": true,
+  "is_laptop": true,
+  "os_caption": "Microsoft Windows 10 Home",
+  "os_arch": "64-bit",
+  "os_build": "19045",
+  "cpu_name": "Intel(R) Core(TM) i3-7100U CPU @ 2.40GHz",
+  "cpu_cores": 2,
+  "cpu_threads": 4,
+  "ram_total_gb": 8.0,
+  "ram_free_gb": 1.4,
+  "last_boot": "2026-11-20T09:00:00",
+  "uptime_hours": 294.0,
+  "power_plan_raw": "Power Scheme GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c  (High performance)",
+  "power_plan_guid": "8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c",
+  "power_plan_name": "High performance",
+  "volumes": [
+    {
+      "drive_letter": "C",
+      "label": "OS",
+      "size_gb": 237.5,
+      "free_gb": 21.0,
+      "free_pct": 8.84
+    }
+  ],
+  "physical_disks": [
+    {
+      "friendly_name": "KINGSTON SA400S37240G",
+      "media_type": "SSD",
+      "health_status": "Healthy",
+      "operational_status": "OK",
+      "bus_type": "SATA"
+    }
+  ],
+  "top_processes": [
+    {"pid": 4012, "name": "chrome", "cpu_time_s": 1420.5, "ram_mb": 1950.2, "responding": true},
+    {"pid": 1824, "name": "MsMpEng", "cpu_time_s": 980.1, "ram_mb": 410.0, "responding": true},
+    {"pid": 2210, "name": "Teams", "cpu_time_s": 430.0, "ram_mb": 680.5, "responding": true}
+  ],
+  "startup_apps": [
+    {"name": "OneDrive", "command": "OneDrive.exe /background", "location": "HKCU\\Run"},
+    {"name": "Teams", "command": "Teams.exe --processStart", "location": "HKCU\\Run"},
+    {"name": "Spotify", "command": "Spotify.exe --autostart", "location": "HKCU\\Run"},
+    {"name": "Discord", "command": "Update.exe --processStart Discord.exe", "location": "HKCU\\Run"},
+    {"name": "AdobeAAMUpdater", "command": "AdobeUpdater.exe", "location": "HKLM\\Run"},
+    {"name": "Zoom", "command": "Zoom.exe --silent", "location": "HKCU\\Run"}
+  ],
+  "non_ms_services": [
+    {"name": "SupportAssistAgent", "display_name": "Dell SupportAssist", "start_mode": "Auto", "path_name": "C:\\Program Files\\Dell\\SupportAssistAgent\\bin\\SupportAssistAgent.exe"}
+  ],
+  "tunables": {
+    "transparency_enabled": true,
+    "visual_fx_setting": 1,
+    "menu_show_delay_ms": "400",
+    "defender_scan_cpu": 50,
+    "diagtrack_status": "Running",
+    "wsl_installed": true,
+    "wsl_config_exists": false
+  }
+}

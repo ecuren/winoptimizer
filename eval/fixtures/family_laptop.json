@@ -1,0 +1,55 @@
+{
+  "timestamp_utc": "2026-12-02T15:10:00Z",
+  "computer_name": "FAMILY-LAPTOP-TUNED",
+  "manufacturer": "Lenovo",
+  "model": "IdeaPad 5 15ALC05",
+  "is_admin": true,
+  "is_laptop": true,
+  "os_caption": "Microsoft Windows 11 Home",
+  "os_arch": "64-bit",
+  "os_build": "22631",
+  "cpu_name": "AMD Ryzen 5 5500U with Radeon Graphics",
+  "cpu_cores": 6,
+  "cpu_threads": 12,
+  "ram_total_gb": 16.0,
+  "ram_free_gb": 9.8,
+  "last_boot": "2026-12-02T08:00:00",
+  "uptime_hours": 7.2,
+  "power_plan_raw": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "power_plan_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "power_plan_name": "Balanced",
+  "volumes": [
+    {
+      "drive_letter": "C",
+      "label": "Windows",
+      "size_gb": 475.0,
+      "free_gb": 225.0,
+      "free_pct": 47.37
+    }
+  ],
+  "physical_disks": [
+    {
+      "friendly_name": "SK hynix BC711 HFM512GD3JX013N",
+      "media_type": "SSD",
+      "health_status": "Healthy",
+      "operational_status": "OK",
+      "bus_type": "NVMe"
+    }
+  ],
+  "top_processes": [
+    {"pid": 3102, "name": "msedge", "cpu_time_s": 140.0, "ram_mb": 720.0, "responding": true}
+  ],
+  "startup_apps": [
+    {"name": "SecurityHealth", "command": "SecurityHealthSystray.exe", "location": "HKLM\\Run"}
+  ],
+  "non_ms_services": [],
+  "tunables": {
+    "transparency_enabled": false,
+    "visual_fx_setting": 2,
+    "menu_show_delay_ms": "100",
+    "defender_scan_cpu": 20,
+    "diagtrack_status": "Stopped",
+    "wsl_installed": false,
+    "wsl_config_exists": false
+  }
+}

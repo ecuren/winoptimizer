@@ -1,0 +1,11 @@
+# Runtime diagnostics and machine-specific snapshots/logs (keep private)
+data/
+eval/results/*_before.json
+eval/results/*_after.json
+
+# Python bytecode & caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/

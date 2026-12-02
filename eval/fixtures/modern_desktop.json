@@ -1,0 +1,60 @@
+{
+  "timestamp_utc": "2026-12-02T15:05:00Z",
+  "computer_name": "MODERN-DESKTOP-01",
+  "manufacturer": "ASUS",
+  "model": "ROG STRIX X670E-E",
+  "is_admin": true,
+  "is_laptop": false,
+  "os_caption": "Microsoft Windows 11 Pro",
+  "os_arch": "64-bit",
+  "os_build": "26100",
+  "cpu_name": "AMD Ryzen 9 7950X 16-Core Processor",
+  "cpu_cores": 16,
+  "cpu_threads": 32,
+  "ram_total_gb": 64.0,
+  "ram_free_gb": 48.2,
+  "last_boot": "2026-12-01T18:00:00",
+  "uptime_hours": 21.0,
+  "power_plan_raw": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "power_plan_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "power_plan_name": "Balanced",
+  "volumes": [
+    {
+      "drive_letter": "C",
+      "label": "NVMe_System",
+      "size_gb": 1862.0,
+      "free_gb": 1120.5,
+      "free_pct": 60.18
+    }
+  ],
+  "physical_disks": [
+    {
+      "friendly_name": "Samsung SSD 990 PRO 2TB",
+      "media_type": "SSD",
+      "health_status": "Healthy",
+      "operational_status": "OK",
+      "bus_type": "NVMe"
+    }
+  ],
+  "top_processes": [
+    {"pid": 5120, "name": "ArmouryCrate.Service", "cpu_time_s": 310.2, "ram_mb": 290.0, "responding": true},
+    {"pid": 4412, "name": "Code", "cpu_time_s": 820.4, "ram_mb": 1450.0, "responding": true}
+  ],
+  "startup_apps": [
+    {"name": "ArmouryCrate", "command": "ArmouryCrate.exe", "location": "HKLM\\Run"},
+    {"name": "Steam", "command": "steam.exe -silent", "location": "HKCU\\Run"}
+  ],
+  "non_ms_services": [
+    {"name": "ArmouryCrateService", "display_name": "Armoury Crate Service", "start_mode": "Auto", "path_name": "C:\\Program Files\\ASUS\\ARMOURY CRATE Service\\ArmouryCrate.Service.exe"},
+    {"name": "LightingService", "display_name": "ASUS LightingService", "start_mode": "Auto", "path_name": "C:\\Program Files (x86)\\LightingService\\LightingService.exe"}
+  ],
+  "tunables": {
+    "transparency_enabled": true,
+    "visual_fx_setting": 0,
+    "menu_show_delay_ms": "400",
+    "defender_scan_cpu": 50,
+    "diagtrack_status": "Running",
+    "wsl_installed": true,
+    "wsl_config_exists": true
+  }
+}

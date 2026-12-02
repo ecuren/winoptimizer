@@ -1,0 +1,53 @@
+{
+  "timestamp_utc": "2026-12-02T15:15:00Z",
+  "computer_name": "EDGE-DEGRADED-DISK",
+  "manufacturer": "HP",
+  "model": "Pavilion 15",
+  "is_admin": false,
+  "is_laptop": true,
+  "os_caption": "Microsoft Windows 10 Home",
+  "os_arch": "64-bit",
+  "os_build": "19045",
+  "cpu_name": "Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz",
+  "cpu_cores": 4,
+  "cpu_threads": 8,
+  "ram_total_gb": 8.0,
+  "ram_free_gb": 2.1,
+  "last_boot": "2026-12-01T10:00:00",
+  "uptime_hours": 29.0,
+  "power_plan_raw": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "power_plan_guid": "381b4222-f694-41f0-9685-ff5bb260df2e",
+  "power_plan_name": "Balanced",
+  "volumes": [
+    {
+      "drive_letter": "C",
+      "label": "Windows",
+      "size_gb": 930.0,
+      "free_gb": 420.0,
+      "free_pct": 45.16
+    }
+  ],
+  "physical_disks": [
+    {
+      "friendly_name": "ST1000LM035-1RK172",
+      "media_type": "HDD",
+      "health_status": "Warning",
+      "operational_status": "Predictive Failure",
+      "bus_type": "SATA"
+    }
+  ],
+  "top_processes": [
+    {"pid": 1200, "name": "System", "cpu_time_s": 540.0, "ram_mb": 120.0, "responding": true}
+  ],
+  "startup_apps": [],
+  "non_ms_services": [],
+  "tunables": {
+    "transparency_enabled": true,
+    "visual_fx_setting": 1,
+    "menu_show_delay_ms": "400",
+    "defender_scan_cpu": 50,
+    "diagtrack_status": "Running",
+    "wsl_installed": false,
+    "wsl_config_exists": false
+  }
+}
